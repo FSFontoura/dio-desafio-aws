@@ -58,6 +58,7 @@ A implementação de ferramentas na empresa **Abstergo Industries** tem como esp
 
 ## Estrutura do Repositório
 
+''
 ├── Anexos/
 │   ├── 001-anexo1-diagrama.md                 # Diagrama de Arquitetura Serverless do E-commerce B2B
 │   ├── 001-arquitetura-aws-abstergo-2.png     # Diagrama de Arquitetura Serverless do E-commerce B2B
@@ -65,7 +66,7 @@ A implementação de ferramentas na empresa **Abstergo Industries** tem como esp
 │   ├── 003-politicas-acesso-iam.md            # Checklist de Boas Práticas de Segurança e IAM
 │   └── 04-documentacao-api-ecommerce.xlsx     #  Documentação Técnica
 └── README.md
-
+''
 
 
 
